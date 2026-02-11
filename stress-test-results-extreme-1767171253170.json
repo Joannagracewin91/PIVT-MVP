@@ -1,0 +1,183 @@
+{
+  "suiteName": "PIVT Enterprise Stress Test Suite",
+  "startTime": "2025-12-31T08:54:12.859Z",
+  "endTime": "2025-12-31T08:54:13.151Z",
+  "totalDuration": 290.32292300000006,
+  "totalTests": 8,
+  "passed": 7,
+  "failed": 1,
+  "warnings": 1,
+  "results": [
+    {
+      "testName": "Data Generation Performance",
+      "passed": true,
+      "duration": 32.02211200000005,
+      "operations": 10000,
+      "throughput": 312284.2116097772,
+      "avgLatency": 1.6011056000000026,
+      "p95Latency": 2.3893549999999664,
+      "p99Latency": 4.5150240000000395,
+      "maxLatency": 4.5150240000000395,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "totalEntities": 10000,
+        "iterationsRun": 20
+      }
+    },
+    {
+      "testName": "Entity Resolution Stress",
+      "passed": true,
+      "duration": 11.849120999999457,
+      "operations": 111100,
+      "throughput": 9376222.928266587,
+      "avgLatency": 0.11849120999999457,
+      "p95Latency": 0.20563599999996995,
+      "p99Latency": 0.528410000000008,
+      "maxLatency": 1.5930720000000065,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "totalComparisons": 111100,
+        "duplicatesFound": 95600
+      }
+    },
+    {
+      "testName": "Waterfall Calculation Stress",
+      "passed": true,
+      "duration": 54.03655100000043,
+      "operations": 100,
+      "throughput": 1850.5992360615169,
+      "avgLatency": 0.5403655100000043,
+      "p95Latency": 0.8939240000000268,
+      "p99Latency": 2.4233820000000037,
+      "maxLatency": 3.733703000000048,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "totalCalculations": 100,
+        "validCalculations": 100,
+        "waterfallErrors": 0,
+        "errorRate": "0.00%",
+        "successRate": "100.00%"
+      }
+    },
+    {
+      "testName": "Data Validation Stress",
+      "passed": true,
+      "duration": 18.50075500000014,
+      "operations": 194500,
+      "throughput": 10513084.466012254,
+      "avgLatency": 0.1850075500000014,
+      "p95Latency": 0.30261100000001306,
+      "p99Latency": 0.8074320000000057,
+      "maxLatency": 1.633784999999989,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "totalValidations": 194500,
+        "validationFailures": 3100,
+        "failureRate": "1.59%"
+      }
+    },
+    {
+      "testName": "Concurrent Operations Stress",
+      "passed": true,
+      "duration": 1.4089290000000005,
+      "operations": 50,
+      "throughput": 35487.94864751877,
+      "avgLatency": 0.025695100000001504,
+      "p95Latency": 0.042881000000022595,
+      "p99Latency": 0.060563999999999396,
+      "maxLatency": 0.060563999999999396,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "concurrency": 50,
+        "successfulOperations": 50,
+        "failedOperations": 0
+      }
+    },
+    {
+      "testName": "Memory Stress Test",
+      "passed": true,
+      "duration": 17.462777000000017,
+      "operations": 5,
+      "throughput": 286.32330356162686,
+      "avgLatency": 3.492555400000003,
+      "p95Latency": 17.462777000000017,
+      "p99Latency": 17.462777000000017,
+      "maxLatency": 17.462777000000017,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "initialMemory": "18.17MB",
+        "peakMemory": "23.68MB",
+        "memoryGrowth": "5.51MB"
+      }
+    },
+    {
+      "testName": "Edge Case Handling",
+      "passed": true,
+      "duration": 0.022202999999876738,
+      "operations": 10,
+      "throughput": 450389.58699524915,
+      "avgLatency": 0.0022202999999876736,
+      "p95Latency": 0.0052419999999528955,
+      "p99Latency": 0.0052419999999528955,
+      "maxLatency": 0.0052419999999528955,
+      "errors": [],
+      "warnings": [],
+      "details": {
+        "totalEdgeCases": 10,
+        "handledEdgeCases": 10,
+        "handlingRate": "100.00%"
+      }
+    },
+    {
+      "testName": "Large-Scale Waterfall (1000+ stakeholders)",
+      "passed": false,
+      "duration": 31.903362000000016,
+      "operations": 5,
+      "throughput": 156.72329455434814,
+      "avgLatency": 6.3806724000000035,
+      "p95Latency": 21.71004300000004,
+      "p99Latency": 21.71004300000004,
+      "maxLatency": 21.71004300000004,
+      "errors": [
+        "Only 4/5 large-scale waterfalls were valid"
+      ],
+      "warnings": [
+        "Waterfall with 100 stakeholders had validation issues"
+      ],
+      "details": {
+        "scales": [
+          100,
+          500,
+          1000,
+          2000,
+          5000
+        ],
+        "totalCalculations": 5,
+        "validCalculations": 4,
+        "successRate": "80.00%"
+      }
+    }
+  ],
+  "systemHealth": {
+    "overallScore": 89,
+    "scalabilityScore": 85,
+    "reliabilityScore": 75,
+    "performanceScore": 100,
+    "dataIntegrityScore": 100,
+    "bottlenecks": [
+      "Large-Scale Waterfall (1000+ stakeholders): Low throughput (157 ops/sec)"
+    ],
+    "criticalIssues": [
+      "Large-Scale Waterfall (1000+ stakeholders): Test failed - Only 4/5 large-scale waterfalls were valid"
+    ]
+  },
+  "recommendations": [
+    "🟢 System is pilot-ready"
+  ]
+}

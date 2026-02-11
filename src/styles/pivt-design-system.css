@@ -1,0 +1,314 @@
+/**
+ * PIVT Design System
+ * Dual-Mode Interface: Cover (Light) and Glass (Dark)
+ */
+
+/* ============================================
+   COVER MODE (Light) - Apple Simplicity
+   ============================================ */
+
+[data-view-mode="cover"] {
+  /* Backgrounds */
+  --pivt-bg-primary: #F5F5F7;
+  --pivt-bg-card: #FFFFFF;
+  --pivt-bg-hover: rgba(0, 0, 0, 0.02);
+  --pivt-bg-elevated: #FFFFFF;
+  
+  /* Text */
+  --pivt-text-primary: #000000;
+  --pivt-text-secondary: rgba(0, 0, 0, 0.5);
+  --pivt-text-tertiary: rgba(0, 0, 0, 0.3);
+  
+  /* Status (iOS system colors) */
+  --pivt-status-ready: #00C853;
+  --pivt-status-pending: #FF9500;
+  --pivt-status-blocked: #FF3B30;
+  --pivt-status-info: #007AFF;
+  
+  /* Shadows */
+  --pivt-shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --pivt-shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --pivt-shadow-heavy: 0 16px 48px rgba(0, 0, 0, 0.12);
+  
+  /* Borders */
+  --pivt-border: rgba(0, 0, 0, 0.1);
+  --pivt-border-strong: rgba(0, 0, 0, 0.2);
+  
+  /* Interactive */
+  --pivt-interactive: #007AFF;
+  --pivt-interactive-hover: #0051D5;
+}
+
+/* ============================================
+   GLASS MODE (Dark) - Ontology Visible
+   ============================================ */
+
+[data-view-mode="glass"] {
+  /* Backgrounds */
+  --pivt-bg-primary: #0B0B0B;
+  --pivt-bg-card: #111111;
+  --pivt-bg-elevated: #1A1A1A;
+  --pivt-bg-glass: rgba(255, 255, 255, 0.03);
+  --pivt-bg-void: #000000;
+  
+  /* Text */
+  --pivt-text-primary: #FFFFFF;
+  --pivt-text-secondary: rgba(255, 255, 255, 0.6);
+  --pivt-text-tertiary: rgba(255, 255, 255, 0.3);
+  
+  /* Neon Signals */
+  --pivt-neon-safe: #00FFC2;
+  --pivt-neon-critical: #FF2E2E;
+  --pivt-neon-info: #00BFFF;
+  --pivt-neon-warning: #FFD700;
+  
+  /* Status (Neon variants) */
+  --pivt-status-ready: #00FFC2;
+  --pivt-status-pending: #FFD700;
+  --pivt-status-blocked: #FF2E2E;
+  --pivt-status-info: #00BFFF;
+  
+  /* Borders */
+  --pivt-border: rgba(255, 255, 255, 0.1);
+  --pivt-border-strong: rgba(255, 255, 255, 0.2);
+  --pivt-border-glow: rgba(255, 255, 255, 0.3);
+  
+  /* Glow Effects */
+  --pivt-glow-safe: 0 0 20px rgba(0, 255, 194, 0.3);
+  --pivt-glow-critical: 0 0 20px rgba(255, 46, 46, 0.3);
+  --pivt-glow-info: 0 0 20px rgba(0, 191, 255, 0.3);
+  
+  /* Shadows */
+  --pivt-shadow-card: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --pivt-shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.6);
+  --pivt-shadow-heavy: 0 16px 64px rgba(0, 0, 0, 0.8);
+  
+  /* Interactive */
+  --pivt-interactive: #00BFFF;
+  --pivt-interactive-hover: #00FFC2;
+}
+
+/* ============================================
+   GLASSMORPHISM UTILITY
+   ============================================ */
+
+.pivt-glass-panel {
+  background: var(--pivt-bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--pivt-border);
+  border-radius: 16px;
+}
+
+.pivt-glass-panel-strong {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid var(--pivt-border-strong);
+  border-radius: 16px;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+.pivt-text-hero {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.pivt-text-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.pivt-text-body {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.pivt-text-caption {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.pivt-text-micro {
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Financial Numbers - MUST use tabular figures */
+.pivt-financial-number {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+/* ============================================
+   STATUS INDICATORS
+   ============================================ */
+
+.pivt-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.pivt-status-dot.ready {
+  background: var(--pivt-status-ready);
+}
+
+.pivt-status-dot.pending {
+  background: var(--pivt-status-pending);
+}
+
+.pivt-status-dot.blocked {
+  background: var(--pivt-status-blocked);
+}
+
+.pivt-status-dot.info {
+  background: var(--pivt-status-info);
+}
+
+/* Pulsing animation for active status */
+.pivt-status-dot.pulse {
+  animation: pivt-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pivt-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* ============================================
+   CARD STYLES
+   ============================================ */
+
+.pivt-card {
+  background: var(--pivt-bg-card);
+  border: 1px solid var(--pivt-border);
+  border-radius: 12px;
+  box-shadow: var(--pivt-shadow-card);
+  transition: all 0.2s ease;
+}
+
+.pivt-card:hover {
+  box-shadow: var(--pivt-shadow-elevated);
+  border-color: var(--pivt-border-strong);
+}
+
+.pivt-card-elevated {
+  background: var(--pivt-bg-elevated);
+  border: 1px solid var(--pivt-border-strong);
+  border-radius: 16px;
+  box-shadow: var(--pivt-shadow-elevated);
+}
+
+/* ============================================
+   INTERACTIVE ELEMENTS
+   ============================================ */
+
+.pivt-button-primary {
+  background: var(--pivt-interactive);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pivt-button-primary:hover {
+  background: var(--pivt-interactive-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--pivt-shadow-elevated);
+}
+
+.pivt-button-secondary {
+  background: transparent;
+  color: var(--pivt-text-primary);
+  border: 1px solid var(--pivt-border);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pivt-button-secondary:hover {
+  background: var(--pivt-bg-hover);
+  border-color: var(--pivt-border-strong);
+}
+
+/* ============================================
+   GLOW EFFECTS (Glass Mode Only)
+   ============================================ */
+
+[data-view-mode="glass"] .pivt-glow-safe {
+  box-shadow: var(--pivt-glow-safe);
+}
+
+[data-view-mode="glass"] .pivt-glow-critical {
+  box-shadow: var(--pivt-glow-critical);
+}
+
+[data-view-mode="glass"] .pivt-glow-info {
+  box-shadow: var(--pivt-glow-info);
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.pivt-bg-primary {
+  background: var(--pivt-bg-primary);
+}
+
+.pivt-bg-card {
+  background: var(--pivt-bg-card);
+}
+
+.pivt-text-primary {
+  color: var(--pivt-text-primary);
+}
+
+.pivt-text-secondary {
+  color: var(--pivt-text-secondary);
+}
+
+.pivt-text-tertiary {
+  color: var(--pivt-text-tertiary);
+}
+
+.pivt-border {
+  border-color: var(--pivt-border);
+}
+
+/* ============================================
+   TRANSITIONS
+   ============================================ */
+
+.pivt-transition-colors {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.pivt-transition-all {
+  transition: all 0.3s ease;
+}

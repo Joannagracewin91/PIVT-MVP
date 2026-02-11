@@ -1,0 +1,562 @@
+{
+  "deal": {
+    "id": "1b90d99a-0f26-41dd-894a-4ffb364943d4",
+    "name": "Project Horizon",
+    "targetCompany": "TechVentures Inc.",
+    "dealType": "Acquisition",
+    "totalConsideration": 250000000,
+    "expectedCloseDate": "2026-01-14",
+    "status": "active"
+  },
+  "stakeholders": [
+    {
+      "id": "4c4f76cf-e856-4b14-b509-6bf66d503232",
+      "name": "Michael Chen",
+      "email": "michael.chen@example.com",
+      "type": "individual",
+      "ownershipPercentage": 15.5,
+      "shareClass": "common",
+      "shareCount": 1550000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "JPMorgan Chase",
+        "routingNumber": "021000021",
+        "accountNumber": "4301613843",
+        "accountHolderName": "Michael Chen",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "408c4d55-761f-4bb5-86a2-73f24c5576b6",
+      "name": "Sarah Martinez",
+      "email": "sarah.martinez@example.com",
+      "type": "individual",
+      "ownershipPercentage": 12.3,
+      "shareClass": "common",
+      "shareCount": 1230000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Bank of America",
+        "routingNumber": "026009593",
+        "accountNumber": "8248155831",
+        "accountHolderName": "Sarah Martinez",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "172041ea-e754-43ef-8672-63ffc93250f1",
+      "name": "Chen Family Trust",
+      "email": "chen.family.trust@example.com",
+      "type": "trust",
+      "ownershipPercentage": 8.7,
+      "shareClass": "common",
+      "shareCount": 870000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Wells Fargo",
+        "routingNumber": "121000248",
+        "accountNumber": "7886854150",
+        "accountHolderName": "Chen Family Trust",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "3c697360-a332-40fd-bc78-9c5609f9a019",
+      "name": "Sequoia Capital Fund XV",
+      "email": "sequoia.capital.fund.xv@example.com",
+      "type": "entity",
+      "ownershipPercentage": 18.2,
+      "shareClass": "preferred_a",
+      "shareCount": 1820000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": true,
+      "wireDetails": {
+        "bankName": "Citibank",
+        "routingNumber": "021000089",
+        "accountNumber": "5334096213",
+        "accountHolderName": "Sequoia Capital Fund XV",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "96c7dc5a-7f11-435d-853d-1f16ecc86940",
+      "name": "Andreessen Horowitz LP",
+      "email": "andreessen.horowitz.lp@example.com",
+      "type": "entity",
+      "ownershipPercentage": 12.1,
+      "shareClass": "preferred_a",
+      "shareCount": 1210000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "US Bank",
+        "routingNumber": "091000022",
+        "accountNumber": "9016755134",
+        "accountHolderName": "Andreessen Horowitz LP",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "fb125d23-99b6-4317-bc75-ddc8e46e2128",
+      "name": "Accel Partners XII",
+      "email": "accel.partners.xii@example.com",
+      "type": "entity",
+      "ownershipPercentage": 8.5,
+      "shareClass": "preferred_a",
+      "shareCount": 850000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "PNC Bank",
+        "routingNumber": "043000096",
+        "accountNumber": "5057007348",
+        "accountHolderName": "Accel Partners XII",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "01a67818-735d-4dfd-a262-0013ccaee1c9",
+      "name": "Tiger Global Management",
+      "email": "tiger.global.management@example.com",
+      "type": "entity",
+      "ownershipPercentage": 7.8,
+      "shareClass": "preferred_b",
+      "shareCount": 780000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Capital One",
+        "routingNumber": "051405515",
+        "accountNumber": "4526181047",
+        "accountHolderName": "Tiger Global Management",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "4434f927-4b34-437c-a23c-ebb0843e6edf",
+      "name": "Coatue Management LLC",
+      "email": "coatue.management.llc@example.com",
+      "type": "entity",
+      "ownershipPercentage": 5.2,
+      "shareClass": "preferred_b",
+      "shareCount": 520000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "TD Bank",
+        "routingNumber": "031101266",
+        "accountNumber": "7787961665",
+        "accountHolderName": "Coatue Management LLC",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "447949e2-3b4d-410a-a752-ecacc78c7455",
+      "name": "David Kim",
+      "email": "david.kim@example.com",
+      "type": "individual",
+      "ownershipPercentage": 2.1,
+      "shareClass": "common",
+      "shareCount": 210000,
+      "taxFormStatus": "missing",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "First Republic Bank",
+        "routingNumber": "321081669",
+        "accountNumber": "3682285093",
+        "accountHolderName": "David Kim",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "f43d5740-525d-4617-906a-69e0f9b75b96",
+      "name": "Jennifer Walsh",
+      "email": "jennifer.walsh@example.com",
+      "type": "individual",
+      "ownershipPercentage": 1.8,
+      "shareClass": "common",
+      "shareCount": 180000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Silicon Valley Bank",
+        "routingNumber": "121140399",
+        "accountNumber": "9276414465",
+        "accountHolderName": "Jennifer Walsh",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "9bd84d8d-d014-4f06-ad42-a7511b04254c",
+      "name": "Robert Thompson",
+      "email": "robert.thompson@example.com",
+      "type": "individual",
+      "ownershipPercentage": 1.5,
+      "shareClass": "common",
+      "shareCount": 150000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "JPMorgan Chase",
+        "routingNumber": "021000021",
+        "accountNumber": "8298026166",
+        "accountHolderName": "Robert Thompson",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "ebc18ee8-9e1a-474e-834d-b4fb09ddb920",
+      "name": "Amanda Foster",
+      "email": "amanda.foster@example.com",
+      "type": "individual",
+      "ownershipPercentage": 1.2,
+      "shareClass": "common",
+      "shareCount": 120000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": true,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Bank of America",
+        "routingNumber": "026009593",
+        "accountNumber": "6093630472",
+        "accountHolderName": "Amanda J. Foster-Williams",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "508da489-3aa1-420f-b06f-6f3aa5af57cf",
+      "name": "James Wilson",
+      "email": "james.wilson@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.9,
+      "shareClass": "common",
+      "shareCount": 90000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Wells Fargo",
+        "routingNumber": "121000248",
+        "accountNumber": "9733841881",
+        "accountHolderName": "James Wilson",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "43ff1cb8-94fc-4c63-b66b-00567edeff8c",
+      "name": "Emily Rodriguez",
+      "email": "emily.rodriguez@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.8,
+      "shareClass": "common",
+      "shareCount": 80000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Citibank",
+        "routingNumber": "021000089",
+        "accountNumber": "8247036559",
+        "accountHolderName": "Emily Rodriguez",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "aaaa9844-7ec3-499e-a103-1ca08a8176ee",
+      "name": "Christopher Lee",
+      "email": "christopher.lee@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.6,
+      "shareClass": "common",
+      "shareCount": 60000,
+      "taxFormStatus": "missing",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "US Bank",
+        "routingNumber": "091000022",
+        "accountNumber": "5637957499",
+        "accountHolderName": "Christopher Lee",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "2d840ac4-f357-40ba-b8b8-f068eb6370d2",
+      "name": "William Davis",
+      "email": "william.davis@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.5,
+      "shareClass": "common",
+      "shareCount": 50000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "PNC Bank",
+        "routingNumber": "043000096",
+        "accountNumber": "6616178560",
+        "accountHolderName": "William Davis",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "6e07f000-abce-4909-bdad-770e3fe3eec5",
+      "name": "Patricia Brown",
+      "email": "patricia.brown@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.4,
+      "shareClass": "common",
+      "shareCount": 40000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Capital One",
+        "routingNumber": "051405515",
+        "accountNumber": "9120139934",
+        "accountHolderName": "Patricia Brown",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "ac1602ae-10b5-45f7-9f32-baa01177b7de",
+      "name": "Thomas Anderson",
+      "email": "thomas.anderson@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.3,
+      "shareClass": "common",
+      "shareCount": 30000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "TD Bank",
+        "routingNumber": "031101266",
+        "accountNumber": "6253805792",
+        "accountHolderName": "Thomas Anderson",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "015cbff0-44f8-49db-89d9-26da92648c2f",
+      "name": "Lisa Garcia",
+      "email": "lisa.garcia@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.25,
+      "shareClass": "common",
+      "shareCount": 25000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "First Republic Bank",
+        "routingNumber": "321081669",
+        "accountNumber": "7362529994",
+        "accountHolderName": "Lisa Garcia",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "dfa8d9eb-35b8-4143-b30a-9e3733c3db55",
+      "name": "Mark Johnson",
+      "email": "mark.johnson@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.2,
+      "shareClass": "common",
+      "shareCount": 20000,
+      "taxFormStatus": "received",
+      "wireStatus": "missing",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false
+    },
+    {
+      "id": "be685d91-c42b-4fd2-bbf1-dbd59af6ee70",
+      "name": "Nancy White",
+      "email": "nancy.white@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.15,
+      "shareClass": "common",
+      "shareCount": 15000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "JPMorgan Chase",
+        "routingNumber": "021000021",
+        "accountNumber": "1656174303",
+        "accountHolderName": "Nancy White",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "eee13031-d450-412f-9565-4322dc7f79ca",
+      "name": "Kevin Taylor",
+      "email": "kevin.taylor@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.12,
+      "shareClass": "common",
+      "shareCount": 12000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Bank of America",
+        "routingNumber": "026009593",
+        "accountNumber": "3887689968",
+        "accountHolderName": "Kevin Taylor",
+        "accountType": "savings"
+      }
+    },
+    {
+      "id": "19cd8b46-f5ae-485d-bae5-d82f6640c0e7",
+      "name": "Sandra Moore",
+      "email": "sandra.moore@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.1,
+      "shareClass": "common",
+      "shareCount": 10000,
+      "taxFormStatus": "missing",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Wells Fargo",
+        "routingNumber": "121000248",
+        "accountNumber": "1384761049",
+        "accountHolderName": "Sandra Moore",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "ef06ec1c-f095-410e-bafe-7cb8d2b9a0e2",
+      "name": "Brian Clark",
+      "email": "brian.clark@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.08,
+      "shareClass": "common",
+      "shareCount": 8000,
+      "taxFormStatus": "received",
+      "wireStatus": "verified",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false,
+      "wireDetails": {
+        "bankName": "Citibank",
+        "routingNumber": "021000089",
+        "accountNumber": "7160727228",
+        "accountHolderName": "Brian Clark",
+        "accountType": "checking"
+      }
+    },
+    {
+      "id": "cedfa9b7-1276-4a0a-a05c-c482c3e1dbab",
+      "name": "Michelle Lewis",
+      "email": "michelle.lewis@example.com",
+      "type": "individual",
+      "ownershipPercentage": 0.05,
+      "shareClass": "common",
+      "shareCount": 5000,
+      "taxFormStatus": "received",
+      "wireStatus": "missing",
+      "hasNameMismatch": false,
+      "hasPostVerificationChange": false
+    }
+  ],
+  "fundsFlow": {
+    "sources": [
+      {
+        "label": "Buyer Equity",
+        "amount": 150000000,
+        "type": "buyer_equity"
+      },
+      {
+        "label": "Senior Debt (Term Loan)",
+        "amount": 75000000,
+        "type": "senior_debt"
+      },
+      {
+        "label": "Rollover Equity",
+        "amount": 25000000,
+        "type": "rollover_equity_in"
+      }
+    ],
+    "uses": [
+      {
+        "label": "Shareholder Distributions",
+        "amount": 220000000,
+        "type": "shareholder_distribution"
+      },
+      {
+        "label": "Transaction Fees",
+        "amount": 8500000,
+        "type": "transaction_fee"
+      },
+      {
+        "label": "Escrow Funding",
+        "amount": 12500000,
+        "type": "escrow_funding"
+      },
+      {
+        "label": "Working Capital Adjustment",
+        "amount": 5000000,
+        "type": "working_capital_adjustment"
+      },
+      {
+        "label": "Debt Payoff",
+        "amount": 4000000,
+        "type": "debt_payoff"
+      }
+    ]
+  },
+  "wireAlerts": [
+    {
+      "stakeholderId": "ebc18ee8-9e1a-474e-834d-b4fb09ddb920",
+      "alertType": "holder_name_mismatch",
+      "severity": "warning",
+      "previousValue": "Amanda Foster",
+      "newValue": "Amanda J. Foster-Williams"
+    },
+    {
+      "stakeholderId": "3c697360-a332-40fd-bc78-9c5609f9a019",
+      "alertType": "post_verification_change",
+      "severity": "critical",
+      "previousValue": "Silicon Valley Bank (****4521)",
+      "newValue": "Citibank (****6213)"
+    }
+  ],
+  "reconciliationExceptions": []
+}

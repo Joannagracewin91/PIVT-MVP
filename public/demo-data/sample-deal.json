@@ -1,0 +1,336 @@
+{
+  "deal": {
+    "id": "deal-demo-001",
+    "name": "TechVentures Acquisition",
+    "codeName": "PROJECT PHOENIX",
+    "consideration": 85000000,
+    "status": "closing",
+    "closingDate": "2026-02-15",
+    "type": "M&A",
+    "description": "Strategic acquisition of TechVentures Inc. by Phoenix Capital Partners"
+  },
+  "stakeholders": [
+    {
+      "id": "stk-001",
+      "name": "Phoenix Capital Partners",
+      "type": "buyer",
+      "role": "Acquirer",
+      "amount": 85000000,
+      "status": "verified",
+      "email": "deals@phoenixcapital.com",
+      "kycStatus": "approved",
+      "shares": 0,
+      "ownership": 0
+    },
+    {
+      "id": "stk-002",
+      "name": "TechVentures Inc.",
+      "type": "seller",
+      "role": "Target Company",
+      "amount": 75000000,
+      "status": "verified",
+      "email": "legal@techventures.io",
+      "kycStatus": "approved",
+      "shares": 10000000,
+      "ownership": 100
+    },
+    {
+      "id": "stk-003",
+      "name": "Sarah Chen",
+      "type": "shareholder",
+      "role": "Founder & CEO",
+      "amount": 25500000,
+      "status": "verified",
+      "email": "sarah.chen@techventures.io",
+      "kycStatus": "approved",
+      "shares": 2500000,
+      "ownership": 25
+    },
+    {
+      "id": "stk-004",
+      "name": "Michael Rodriguez",
+      "type": "shareholder",
+      "role": "Co-Founder & CTO",
+      "amount": 20400000,
+      "status": "verified",
+      "email": "m.rodriguez@techventures.io",
+      "kycStatus": "approved",
+      "shares": 2000000,
+      "ownership": 20
+    },
+    {
+      "id": "stk-005",
+      "name": "Sequoia Capital Fund XV",
+      "type": "investor",
+      "role": "Series B Lead",
+      "amount": 15300000,
+      "status": "verified",
+      "email": "ir@sequoia.com",
+      "kycStatus": "approved",
+      "shares": 1500000,
+      "ownership": 15
+    },
+    {
+      "id": "stk-006",
+      "name": "Andreessen Horowitz",
+      "type": "investor",
+      "role": "Series A Lead",
+      "amount": 10200000,
+      "status": "pending",
+      "email": "deals@a16z.com",
+      "kycStatus": "pending",
+      "shares": 1000000,
+      "ownership": 10
+    },
+    {
+      "id": "stk-007",
+      "name": "First Republic Escrow",
+      "type": "escrow_agent",
+      "role": "Escrow Agent",
+      "amount": 8500000,
+      "status": "verified",
+      "email": "escrow@firstrepublic.com",
+      "kycStatus": "approved",
+      "shares": 0,
+      "ownership": 0
+    },
+    {
+      "id": "stk-008",
+      "name": "Employee Option Pool",
+      "type": "option_pool",
+      "role": "ESOP",
+      "amount": 5100000,
+      "status": "verified",
+      "email": "hr@techventures.io",
+      "kycStatus": "approved",
+      "shares": 500000,
+      "ownership": 5
+    }
+  ],
+  "waterfall": [
+    {
+      "tier": 1,
+      "name": "Escrow Holdback",
+      "amount": 8500000,
+      "percentage": 10.0,
+      "status": "funded",
+      "recipients": ["First Republic Escrow"]
+    },
+    {
+      "tier": 2,
+      "name": "Transaction Fees & Expenses",
+      "amount": 2125000,
+      "percentage": 2.5,
+      "status": "pending",
+      "recipients": ["Legal Counsel", "Investment Bank", "Accountants"]
+    },
+    {
+      "tier": 3,
+      "name": "Series B Preferred",
+      "amount": 15300000,
+      "percentage": 18.0,
+      "status": "ready",
+      "recipients": ["Sequoia Capital Fund XV"]
+    },
+    {
+      "tier": 4,
+      "name": "Series A Preferred",
+      "amount": 10200000,
+      "percentage": 12.0,
+      "status": "kyc_pending",
+      "recipients": ["Andreessen Horowitz"]
+    },
+    {
+      "tier": 5,
+      "name": "Common Shareholders",
+      "amount": 48875000,
+      "percentage": 57.5,
+      "status": "ready",
+      "recipients": ["Sarah Chen", "Michael Rodriguez", "Employee Option Pool"]
+    }
+  ],
+  "capTable": {
+    "totalShares": 10000000,
+    "shareClasses": [
+      {
+        "name": "Common",
+        "shares": 5000000,
+        "percentage": 50,
+        "liquidationPreference": 0,
+        "participating": false
+      },
+      {
+        "name": "Series A Preferred",
+        "shares": 2000000,
+        "percentage": 20,
+        "liquidationPreference": 10000000,
+        "participating": false
+      },
+      {
+        "name": "Series B Preferred",
+        "shares": 2500000,
+        "percentage": 25,
+        "liquidationPreference": 15000000,
+        "participating": true
+      },
+      {
+        "name": "Options",
+        "shares": 500000,
+        "percentage": 5,
+        "liquidationPreference": 0,
+        "participating": false
+      }
+    ],
+    "shareholders": [
+      {"name": "Sarah Chen", "class": "Common", "shares": 2500000, "percentage": 25},
+      {"name": "Michael Rodriguez", "class": "Common", "shares": 2000000, "percentage": 20},
+      {"name": "Sequoia Capital Fund XV", "class": "Series B Preferred", "shares": 1500000, "percentage": 15},
+      {"name": "Andreessen Horowitz", "class": "Series A Preferred", "shares": 1000000, "percentage": 10},
+      {"name": "Accel Partners XII", "class": "Series A Preferred", "shares": 800000, "percentage": 8},
+      {"name": "James Wilson", "class": "Options", "shares": 200000, "percentage": 2},
+      {"name": "Emily Davis", "class": "Options", "shares": 150000, "percentage": 1.5},
+      {"name": "Chen Family Trust", "class": "Common", "shares": 350000, "percentage": 3.5},
+      {"name": "Robert Kim", "class": "Options", "shares": 100000, "percentage": 1},
+      {"name": "Angel Syndicate", "class": "Common", "shares": 150000, "percentage": 1.5}
+    ]
+  },
+  "documents": [
+    {
+      "id": "doc-001",
+      "name": "Stock Purchase Agreement",
+      "type": "legal",
+      "status": "signed",
+      "uploadedAt": "2026-01-10",
+      "confidence": 98
+    },
+    {
+      "id": "doc-002",
+      "name": "Cap Table - Final",
+      "type": "financial",
+      "status": "verified",
+      "uploadedAt": "2026-01-08",
+      "confidence": 95
+    },
+    {
+      "id": "doc-003",
+      "name": "Wire Instructions - Seller",
+      "type": "banking",
+      "status": "pending_verification",
+      "uploadedAt": "2026-01-12",
+      "confidence": 87
+    },
+    {
+      "id": "doc-004",
+      "name": "Escrow Agreement",
+      "type": "legal",
+      "status": "signed",
+      "uploadedAt": "2026-01-09",
+      "confidence": 99
+    },
+    {
+      "id": "doc-005",
+      "name": "Disclosure Schedules",
+      "type": "legal",
+      "status": "under_review",
+      "uploadedAt": "2026-01-11",
+      "confidence": 92
+    }
+  ],
+  "payments": [
+    {
+      "id": "pmt-001",
+      "recipient": "TechVentures Inc.",
+      "amount": 75000000,
+      "status": "pending_approval",
+      "bank": "JPMorgan Chase",
+      "currency": "USD",
+      "wireInstructions": {
+        "accountName": "TechVentures Inc.",
+        "accountNumber": "****4521",
+        "routingNumber": "021000021",
+        "bankName": "JPMorgan Chase"
+      }
+    },
+    {
+      "id": "pmt-002",
+      "recipient": "Sarah Chen",
+      "amount": 25500000,
+      "status": "ready",
+      "bank": "Bank of America",
+      "currency": "USD",
+      "wireInstructions": {
+        "accountName": "Sarah Chen",
+        "accountNumber": "****7832",
+        "routingNumber": "026009593",
+        "bankName": "Bank of America"
+      }
+    },
+    {
+      "id": "pmt-003",
+      "recipient": "Michael Rodriguez",
+      "amount": 20400000,
+      "status": "ready",
+      "bank": "Wells Fargo",
+      "currency": "USD",
+      "wireInstructions": {
+        "accountName": "Michael Rodriguez",
+        "accountNumber": "****9156",
+        "routingNumber": "121000248",
+        "bankName": "Wells Fargo"
+      }
+    },
+    {
+      "id": "pmt-004",
+      "recipient": "Andreessen Horowitz",
+      "amount": 10200000,
+      "status": "kyc_pending",
+      "bank": "Silicon Valley Bank",
+      "currency": "USD",
+      "wireInstructions": null
+    },
+    {
+      "id": "pmt-005",
+      "recipient": "First Republic Escrow",
+      "amount": 8500000,
+      "status": "funded",
+      "bank": "First Republic Bank",
+      "currency": "USD",
+      "wireInstructions": {
+        "accountName": "First Republic Escrow - TechVentures",
+        "accountNumber": "****3847",
+        "routingNumber": "321081669",
+        "bankName": "First Republic Bank"
+      }
+    }
+  ],
+  "timeline": [
+    {"date": "2025-11-15", "event": "LOI Signed", "status": "completed"},
+    {"date": "2025-12-01", "event": "Due Diligence Started", "status": "completed"},
+    {"date": "2025-12-20", "event": "Cap Table Verified", "status": "completed"},
+    {"date": "2026-01-05", "event": "SPA Executed", "status": "completed"},
+    {"date": "2026-01-10", "event": "Escrow Funded", "status": "completed"},
+    {"date": "2026-01-15", "event": "KYC Collection", "status": "in_progress"},
+    {"date": "2026-02-01", "event": "Final Approvals", "status": "pending"},
+    {"date": "2026-02-15", "event": "Closing & Disbursement", "status": "pending"}
+  ],
+  "agents": {
+    "payingAgent": {
+      "name": "PIVT Paying Agent",
+      "status": "active",
+      "lastAction": "Prepared payment for approval",
+      "confidence": 97
+    },
+    "complianceAgent": {
+      "name": "PIVT Compliance Agent",
+      "status": "active",
+      "lastAction": "Flagged stakeholder for review",
+      "confidence": 72
+    },
+    "kycAgent": {
+      "name": "PIVT KYC Agent",
+      "status": "active",
+      "lastAction": "Verified 5 stakeholders",
+      "confidence": 95
+    }
+  }
+}

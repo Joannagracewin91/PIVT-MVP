@@ -1,0 +1,137 @@
+{
+  "deal": {
+    "id": "deal-demo-001",
+    "name": "TechVentures Acquisition",
+    "codeName": "PROJECT PHOENIX",
+    "consideration": 85000000,
+    "status": "closing",
+    "closingDate": "2026-02-15",
+    "type": "M&A"
+  },
+  "stakeholders": [
+    {
+      "id": "stk-001",
+      "name": "Phoenix Capital Partners",
+      "type": "buyer",
+      "amount": 85000000,
+      "status": "verified",
+      "email": "deals@phoenixcapital.com",
+      "kycStatus": "approved"
+    },
+    {
+      "id": "stk-002", 
+      "name": "TechVentures Inc.",
+      "type": "seller",
+      "amount": 75000000,
+      "status": "verified",
+      "email": "legal@techventures.io",
+      "kycStatus": "approved"
+    },
+    {
+      "id": "stk-003",
+      "name": "Sarah Chen",
+      "type": "shareholder",
+      "amount": 5500000,
+      "status": "pending",
+      "email": "sarah.chen@email.com",
+      "kycStatus": "pending"
+    },
+    {
+      "id": "stk-004",
+      "name": "Michael Rodriguez",
+      "type": "shareholder",
+      "amount": 3200000,
+      "status": "verified",
+      "email": "m.rodriguez@email.com",
+      "kycStatus": "approved"
+    },
+    {
+      "id": "stk-005",
+      "name": "First Republic Escrow",
+      "type": "escrow_agent",
+      "amount": 8500000,
+      "status": "verified",
+      "email": "escrow@firstrepublic.com",
+      "kycStatus": "approved"
+    }
+  ],
+  "waterfall": [
+    {
+      "tier": 1,
+      "name": "Escrow Holdback",
+      "amount": 8500000,
+      "percentage": 10.0,
+      "status": "funded"
+    },
+    {
+      "tier": 2,
+      "name": "Transaction Fees",
+      "amount": 2125000,
+      "percentage": 2.5,
+      "status": "pending"
+    },
+    {
+      "tier": 3,
+      "name": "Preferred Shareholders",
+      "amount": 25000000,
+      "percentage": 29.4,
+      "status": "ready"
+    },
+    {
+      "tier": 4,
+      "name": "Common Shareholders",
+      "amount": 49375000,
+      "percentage": 58.1,
+      "status": "ready"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-001",
+      "name": "Stock Purchase Agreement",
+      "type": "legal",
+      "status": "signed",
+      "uploadedAt": "2026-01-10"
+    },
+    {
+      "id": "doc-002",
+      "name": "Cap Table - Final",
+      "type": "financial",
+      "status": "verified",
+      "uploadedAt": "2026-01-08"
+    },
+    {
+      "id": "doc-003",
+      "name": "Wire Instructions - Seller",
+      "type": "banking",
+      "status": "pending_verification",
+      "uploadedAt": "2026-01-12"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pmt-001",
+      "recipient": "TechVentures Inc.",
+      "amount": 75000000,
+      "status": "pending_approval",
+      "bank": "JPMorgan Chase",
+      "currency": "USD"
+    },
+    {
+      "id": "pmt-002",
+      "recipient": "Sarah Chen",
+      "amount": 5500000,
+      "status": "kyc_pending",
+      "bank": "Bank of America",
+      "currency": "USD"
+    },
+    {
+      "id": "pmt-003",
+      "recipient": "Michael Rodriguez",
+      "amount": 3200000,
+      "status": "ready",
+      "bank": "Wells Fargo",
+      "currency": "USD"
+    }
+  ]
+}
